@@ -8,7 +8,7 @@
 // Use Sri Lankan country code 94.
 // Example: 94771234567
 
-const WHATSAPP_NUMBER = "947XXXXXXXX";
+const WHATSAPP_NUMBER = "+947645985";
 
 // Shopping cart
 let cart = [];
@@ -17,13 +17,13 @@ let cart = [];
 const foodMenu = [
     {
         id: 1,
-        name: "Rice & Curry",
+        name: "Rice and Curry",
         price: 650
     },
     {
         id: 2,
-        name: "Fried Rice",
-        price: 750
+        name: "Cakes and Backin iteams",
+        price: 1500 onwards
     },
     {
         id: 3,
