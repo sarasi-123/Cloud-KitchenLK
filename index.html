@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CLOUD KITCHEN | Homemade Food Delivery</title>
+
+    <meta name="description" content="Cloud Kitchen offers fresh, delicious and affordable homemade food delivered with love.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #fffaf2;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #263d2c;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #e9bd76;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #e9bd76;
+        }
+
+        .hero {
+            min-height: 480px;
+            background:
+                linear-gradient(rgba(0,0,0,0.55),
+                rgba(0,0,0,0.55)),
+                url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600");
+
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e9bd76;
+            color: #263d2c;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #d7a34f;
+        }
+
+        section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #263d2c;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            max-width: 700px;
+            margin: auto;
+            color: #666;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .food-card h3 {
+            color: #263d2c;
+            margin: 15px 10px 5px;
+        }
+
+        .food-card p {
+            color: #777;
+            padding: 0 12px;
+        }
+
+        .price {
+            color: #b47b28;
+            font-weight: bold;
+            font-size: 19px;
+            margin: 10px;
+        }
+
+        .food-card .btn {
+            margin-bottom: 20px;
+        }
+
+        .about {
+            background: #f0eadf;
+        }
+
+        .contact {
+            background: #fffaf2;
+        }
+
+        .contact p {
+            margin: 12px 0;
+        }
+
+        footer {
+            background: #263d2c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #e9bd76;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">CLOUD KITCHEN</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div>
+            <h1>Welcome to CLOUD KITCHEN</h1>
+
+            <p>Freshly Made, Lovingly Delivered.</p>
+
+            <p>Enjoy delicious homemade food prepared with love and care.</p>
+
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section>
+        <h2 class="section-title">Homemade Goodness!</h2>
+
+        <p class="intro">
+            At Cloud Kitchen, we believe that great food starts with love.
+            We prepare delicious homemade meals using fresh ingredients
+            and deliver happiness right to your doorstep.
+        </p>
+    </section>
+
+    <!-- Food Menu -->
+    <section id="menu">
+        <h2 class="section-title">Our Food Menu</h2>
+
+        <p class="intro">
+            Discover our delicious homemade food selections.
+        </p>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+                     alt="Rice and curry">
+
+                <h3>Rice & Curry</h3>
+
+                <p>Delicious homemade rice and curry.</p>
+
+                <div class="price">Rs. 650</div>
+
+                <a href="#contact" class="btn">Order Now</a>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600"
+                     alt="Fried rice">
+
+                <h3>Fried Rice</h3>
+
+                <p>Freshly prepared and tasty fried rice.</p>
+
+                <div class="price">Rs. 750</div>
+
+                <a href="#contact" class="btn">Order Now</a>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
+                     alt="Homemade pizza">
+
+                <h3>Homemade Special</h3>
+
+                <p>A delicious homemade food special.</p>
+
+                <div class="price">Rs. 850</div>
+
+                <a href="#contact" class="btn">Order Now</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="section-title">About CLOUD KITCHEN</h2>
+
+        <p class="intro">
+            CLOUD KITCHEN is a small home-based food delivery business
+            dedicated to providing fresh, delicious and affordable
+            homemade meals.
+
+            Our mission is to share the taste of homemade cooking
+            with everyone. Every meal is prepared with care, quality
+            ingredients and lots of love.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+
+        <p>Want to enjoy our homemade food?</p>
+
+        <p><strong>Business:</strong> CLOUD KITCHEN</p>
+
+        <p><strong>Location:</strong> Sri Lanka</p>
+
+        <p><strong>Phone:</strong> Add your phone number</p>
+
+        <!-- Replace 947XXXXXXXX with your WhatsApp number -->
+        <a
+            href="https://wa.me/947XXXXXXXX"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer">
+            Order Through WhatsApp
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 <span>CLOUD KITCHEN</span>. All Rights Reserved.</p>
+
+        <p>Freshly Made, Lovingly Delivered.</p>
+    </footer>
+
+</body>
+</html>
