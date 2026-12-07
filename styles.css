@@ -1,0 +1,331 @@
+
+/* =================================
+   CLOUD KITCHEN - WEBSITE STYLES
+   ================================= */
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fffaf2;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Color Theme */
+:root {
+    --primary-color: #263d2c;
+    --secondary-color: #e9bd76;
+    --background-color: #fffaf2;
+    --light-color: #f0eadf;
+    --text-color: #333333;
+    --white-color: #ffffff;
+}
+
+/* Navigation Bar */
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--secondary-color);
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--white-color);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--secondary-color);
+}
+
+/* Home / Hero Section */
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: var(--white-color);
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 13px 28px;
+    margin-top: 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #d5a354;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* General Sections */
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    color: var(--primary-color);
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+.intro {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Food Menu */
+#menu {
+    background-color: var(--background-color);
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
+    gap: 28px;
+    margin-top: 40px;
+}
+
+/* Food Cards */
+.food-card {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-card h3 {
+    color: var(--primary-color);
+    font-size: 21px;
+    margin: 15px 10px 8px;
+}
+
+.food-card p {
+    color: #777777;
+    font-size: 14px;
+    padding: 0 15px;
+}
+
+.price {
+    color: #b47b28;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 12px;
+}
+
+.food-card .btn {
+    margin-bottom: 20px;
+}
+
+/* About Section */
+.about {
+    background-color: var(--light-color);
+}
+
+.about .intro {
+    color: #555555;
+}
+
+/* Contact Section */
+.contact {
+    background-color: var(--background-color);
+}
+
+.contact p {
+    margin: 12px 0;
+    color: #555555;
+    font-size: 16px;
+}
+
+.contact strong {
+    color: var(--primary-color);
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer span {
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Responsive Design - Tablets */
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 3px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 30px 15px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .btn {
+        padding: 11px 20px;
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .intro {
+        font-size: 14px;
+    }
+
+    .menu-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .food-card img {
+        height: 210px;
+    }
+}
+
+/* End of CLOUD KITCHEN Styles */
